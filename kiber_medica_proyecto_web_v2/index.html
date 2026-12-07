@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiber Médica — Sistemas de Control en Biomédica</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top HUD -->
+  <header class="hud-top">
+    <div class="hud-brand">
+      <span class="hud-dot"></span>
+      <span>Kiber Médica // Control en Biomédica</span>
+    </div>
+    <div class="hud-controls">
+      <button class="btn-hud" id="themeToggle" title="Alternar tema claro/oscuro">Tema: Oscuro</button>
+      <button class="btn-hud" onclick="window.print()" title="Exportar o imprimir PDF">PDF / Imprimir</button>
+    </div>
+  </header>
+
+  <!-- Slides Container -->
+  <main class="deck" id="deck">
+
+    <!-- SLIDE 1: PORTADA -->
+    <section class="slide active" data-title="Portada">
+      <div class="slide-inner cover-layout">
+        <div>
+          <div class="kicker">Grupo Estudiantil · IMD</div>
+          <h1>Kiber <span class="serif-italic">Médica</span></h1>
+          <p class="lead">
+            Ingeniería de control y sistemas inteligentes aplicados a problemas de salud.
+          </p>
+          <div class="cover-meta">
+            <span><strong>ÁREA</strong>Control Biomédico</span>
+            <span><strong>COMUNIDAD</strong>IMD</span>
+            <span><strong>FUNDACIÓN</strong>Alonso Orozco</span>
+          </div>
+        </div>
+        <div class="cover-logo-wrap">
+          <img src="logo.png" alt="Logotipo Kiber Médica" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: IDENTIDAD Y LOGO -->
+    <section class="slide" data-title="Identidad y Logotipo">
+      <div class="slide-inner">
+        <div class="kicker">01 · Identidad</div>
+        <h2>¿Qué es <span class="serif-italic">Kiber Médica</span>?</h2>
+        <div class="anatomy-grid">
+          <div class="logo-anatomy-box">
+            <img src="logo.png" alt="Anatomía del logotipo Kiber Médica" />
+          </div>
+          <div class="block-list">
+            <div class="block-item">
+              <span class="tag">ETIMOLOGÍA // ΚΥΒΕΡΝΗΤΙΚΉ</span>
+              <h4>Cibernética y Autorregulación</h4>
+              <p>Del griego <em>kibernetike</em>: ciencia del control y la autorregulación en sistemas.</p>
+            </div>
+            <div class="block-item">
+              <span class="tag">COMPARADOR // [ Κ ]</span>
+              <h4>Referencia y Error</h4>
+              <p>Estado deseado (+) frente a medición real (−).</p>
+            </div>
+            <div class="block-item">
+              <span class="tag">CONTROLADOR // [ ι β ε ρ ]</span>
+              <h4>Estabilidad ante Perturbaciones</h4>
+              <p>La salida iguala la entrada a pesar de perturbaciones externas.</p>
+            </div>
+            <div class="block-item">
+              <span class="tag">RETROALIMENTACIÓN // [ medicus ]</span>
+              <h4>Lazo Cerrado Fisiológico</h4>
+              <p>Sensado médico continuo para regular el sistema.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: PROBLEMÁTICA Y META GLOBAL -->
+    <section class="slide" data-title="Meta Global">
+      <div class="slide-inner">
+        <div class="kicker">02 · Propósito</div>
+        <h2>Meta Global</h2>
+        <div class="contrast-box">
+          <div class="card">
+            <span class="card-index">EL RETO EN IMD</span>
+            <h3>1 periodo en toda la carrera</h3>
+            <p>
+              Control biomédico ocupa solo un periodo del plan de estudios; la mayoría de aplicaciones clínicas quedan fuera.
+            </p>
+          </div>
+          <div class="arrow-divider">&rarr;</div>
+          <div class="card">
+            <span class="card-index">NUESTRO OBJETIVO</span>
+            <h3>Investigar, experimentar y difundir</h3>
+            <p>
+              Explorar temas avanzados por cuenta propia y compartirlos con toda la comunidad IMD.
+            </p>
+          </div>
+        </div>
+        <div class="highlight-quote">
+          De la teoría matemática a simuladores intuitivos y prototipos funcionales.
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: LÍNEAS DE INVESTIGACIÓN -->
+    <section class="slide" data-title="Líneas de Investigación">
+      <div class="slide-inner">
+        <div class="kicker">03 · Aplicaciones</div>
+        <h2>Control en Problemas de Salud</h2>
+        <div class="grid-5">
+          <div class="card">
+            <span class="card-index">01 // PK-PD</span>
+            <h3>Dinámica del Fármaco</h3>
+            <p>Modelado de absorción y dosificación automatizada en el cuerpo humano.</p>
+          </div>
+          <div class="card">
+            <span class="card-index">02 // ROBÓTICA CLÍNICA</span>
+            <h3>Cirugías Mínimamente Invasivas</h3>
+            <p>Sistemas teleoperados y asistencia quirúrgica de precisión.</p>
+          </div>
+          <div class="card">
+            <span class="card-index">03 // BIOPROCESOS</span>
+            <h3>Biorreactores y Automatización</h3>
+            <p>Regulación de cultivo celular y automatización de tareas.</p>
+          </div>
+          <div class="card">
+            <span class="card-index">04 // DISPOSITIVOS</span>
+            <h3>Marcapasos y Exoesqueletos</h3>
+            <p>Regulación cardíaca en lazo cerrado y asistencia biomecánica.</p>
+          </div>
+          <div class="card">
+            <span class="card-index">05 // INTELIGENCIA ARTIFICIAL</span>
+            <h3>Redes Neuronales y CNN</h3>
+            <p>Aprendizaje profundo aplicado a identificación y control.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: ECOSISTEMA Y DIFUSIÓN -->
+    <section class="slide" data-title="Ecosistema de Difusión">
+      <div class="slide-inner">
+        <div class="kicker">04 · Ejecución</div>
+        <h2>¿Cómo lo llevamos a la comunidad?</h2>
+        <div class="grid-3">
+          <div class="card">
+            <span class="card-index">01 // PLATAFORMA WEB</span>
+            <h3>Explicaciones y Simuladores</h3>
+            <p>Sitio abierto con teoría visual, gráficas interactivas y simuladores.</p>
+          </div>
+          <div class="card">
+            <span class="card-index">02 // FORMACIÓN</span>
+            <h3>Talleres Prácticos</h3>
+            <p>Sesiones de modelado matemático y prototipado físico.</p>
+          </div>
+          <div class="card">
+            <span class="card-index">03 // SOSTENIBILIDAD</span>
+            <h3>Monetización de Proyectos</h3>
+            <p>Autofinanciamiento mediante proyectos aplicados y desarrollo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: DINÁMICA DE BAJO ESTRÉS Y CALENDARIO -->
+    <section class="slide" data-title="Dinámica y Horario">
+      <div class="slide-inner">
+        <div class="kicker">05 · Cultura y Ritmo</div>
+        <h2>Grupo de <span class="serif-italic">Bajo Estrés</span></h2>
+
+        <div class="schedule-timeline">
+          <!-- Periodo 1 -->
+          <div class="period-box">
+            <div class="period-header">
+              <span>PERIODO 1</span>
+              <span>3 Sem + ST</span>
+            </div>
+            <div class="week-blocks">
+              <div class="wk active-wk">S1<span>Activa</span></div>
+              <div class="wk active-wk">S2<span>Activa</span></div>
+              <div class="wk active-wk">S3<span>Activa</span></div>
+              <div class="wk exam-wk">S4<span>Clases</span></div>
+              <div class="wk exam-wk">S5<span>Exám.</span></div>
+              <div class="wk st-wk">ST<span>Activa</span></div>
+            </div>
+          </div>
+
+          <!-- Periodo 2 -->
+          <div class="period-box">
+            <div class="period-header">
+              <span>PERIODO 2</span>
+              <span>3 Sem + ST</span>
+            </div>
+            <div class="week-blocks">
+              <div class="wk active-wk">S1<span>Activa</span></div>
+              <div class="wk active-wk">S2<span>Activa</span></div>
+              <div class="wk active-wk">S3<span>Activa</span></div>
+              <div class="wk exam-wk">S4<span>Clases</span></div>
+              <div class="wk exam-wk">S5<span>Exám.</span></div>
+              <div class="wk st-wk">ST<span>Activa</span></div>
+            </div>
+          </div>
+
+          <!-- Periodo 3 -->
+          <div class="period-box">
+            <div class="period-header">
+              <span>PERIODO 3</span>
+              <span>3 Semanas</span>
+            </div>
+            <div class="week-blocks">
+              <div class="wk active-wk">S1<span>Activa</span></div>
+              <div class="wk active-wk">S2<span>Activa</span></div>
+              <div class="wk active-wk">S3<span>Activa</span></div>
+              <div class="wk exam-wk">S4<span>Clases</span></div>
+              <div class="wk exam-wk">S5<span>Finales</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="legend-row">
+          <div class="legend-item"><span class="swatch"></span> Actividad del grupo (S1–S3 + Semanas Tec)</div>
+          <div class="legend-item"><span class="swatch dashed"></span> Pausa del grupo (S4–S5: exámenes y proyectos de clase)</div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <span class="card-index">REGLA DE ORO</span>
+            <h3>Prioridad: tus materias y bloques</h3>
+            <p>El grupo se adapta al calendario académico para nunca interferir con tus entregas.</p>
+          </div>
+          <div class="card">
+            <span class="card-index">DINÁMICA SEMANAL</span>
+            <h3>1 reunión / semana activa</h3>
+            <p><strong>Mini-taller</strong> de control + <strong>revisión breve</strong> de avances por integrante.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: RUTA INICIAL PERIODO 1 -->
+    <section class="slide" data-title="Temario Periodo 1">
+      <div class="slide-inner">
+        <div class="kicker">06 · Arranque Técnico</div>
+        <h2>Mini-Talleres — <span class="serif-italic">Periodo 1</span></h2>
+        <div class="grid-3">
+          <div class="syllabus-card">
+            <div>
+              <span class="syllabus-tag">1P · SEMANA 1</span>
+              <h3>Transformada de Laplace</h3>
+              <ul class="clean-list">
+                <li>Intuición física y geométrica</li>
+                <li>Formalización matemática</li>
+                <li>Diseño de filtros y control continuo</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="syllabus-card">
+            <div>
+              <span class="syllabus-tag">1P · SEMANA 2</span>
+              <h3>Transformada Z</h3>
+              <ul class="clean-list">
+                <li>Intuición en tiempo discreto</li>
+                <li>Filtros digitales (FIR e IIR)</li>
+                <li>Redes neuronales y modelos ARX</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="syllabus-card">
+            <div>
+              <span class="syllabus-tag">1P · SEMANA 3</span>
+              <h3>Amplificadores Operacionales</h3>
+              <ul class="clean-list">
+                <li>Modelación matemática de OpAmps</li>
+                <li>Obtención de función de transferencia</li>
+                <li>Implementación analógica de control</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: RED DE MENTORÍA -->
+    <section class="slide" data-title="Mentoría Docente">
+      <div class="slide-inner">
+        <div class="kicker">07 · Respaldo Académico</div>
+        <h2>Retroalimentación del Profesorado</h2>
+        <div class="grid-3">
+          <div class="mentor-card">
+            <div class="mentor-area">Área 01 // Control</div>
+            <ul class="mentor-list">
+              <li>
+                Dr. Carlos Sotelo
+                <span>Sistemas dinámicos y control</span>
+              </li>
+              <li>
+                Dr. David Sotelo
+                <span>Diseño de controladores</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mentor-card">
+            <div class="mentor-area">Área 02 // Redes Neuronales</div>
+            <ul class="mentor-list">
+              <li>
+                Prof. Félix Martínez
+                <span>Deep Learning y redes neuronales</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mentor-card open-slot">
+            <div class="mentor-area">Área 03 // Robótica</div>
+            <ul class="mentor-list">
+              <li>
+                Por definir
+                <span>Espacio abierto para mentoría en robótica</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: CAPACIDADES TÉCNICAS INICIALES -->
+    <section class="slide" data-title="Capacidades Técnicas">
+      <div class="slide-inner">
+        <div class="kicker">08 · Punto de Partida</div>
+        <h2>Base Técnica — Alonso</h2>
+        <div class="profile-layout">
+          <div class="card">
+            <span class="card-index">NÚCLEO DE CONTROL E IA</span>
+            <h3>Modelado y Controladores</h3>
+            <div class="tag-cloud">
+              <span class="tech-pill">Ecuaciones Diferenciales</span>
+              <span class="tech-pill">PID &amp; Variantes</span>
+              <span class="tech-pill">Matriz de Ganancias</span>
+              <span class="tech-pill">LQR</span>
+              <span class="tech-pill">MPC</span>
+              <span class="tech-pill">Redes Neuronales &amp; CNN</span>
+            </div>
+          </div>
+          <div class="card">
+            <span class="card-index">STACK COMPLEMENTARIO</span>
+            <h3>Herramientas de Implementación</h3>
+            <div style="margin-top: 6px;">
+              <div class="tool-row">
+                <span class="tool-cat">Electrónica</span>
+                <span class="tool-val">Teoría, prototipado y PCB</span>
+              </div>
+              <div class="tool-row">
+                <span class="tool-cat">Modelado 3D</span>
+                <span class="tool-val">SolidWorks · Fusion 360</span>
+              </div>
+              <div class="tool-row">
+                <span class="tool-cat">Bioseñales</span>
+                <span class="tool-val">ECG, EEG, EOG</span>
+              </div>
+              <div class="tool-row">
+                <span class="tool-cat">Simulación</span>
+                <span class="tool-val">MATLAB · Simuladores Web</span>
+              </div>
+              <div class="tool-row">
+                <span class="tool-cat">Redes</span>
+                <span class="tool-val">Wireshark · TLS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10: CIERRE -->
+    <section class="slide" data-title="Cierre">
+      <div class="slide-inner closing-center">
+        <div class="kicker">Kiber Médica · IMD</div>
+        <h2>De la ecuación al <span class="serif-italic">impacto clínico</span></h2>
+        <p class="lead" style="margin: 0 auto;">
+          Aprende, simula y construye sistemas de control biomédico a tu ritmo.
+        </p>
+        <div class="formula-banner">
+          u(t) = K · e(t) &nbsp;&rarr;&nbsp; Autorregulación aplicada a la salud
+        </div>
+        <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; color: var(--text-muted);">
+          ¿Te sumas? Hablemos.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Progress Bar -->
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <!-- Bottom HUD -->
+  <footer class="hud-bottom">
+    <div id="slideTitle">Portada</div>
+    <div id="slideCounter">01 / 10</div>
+    <div class="nav-arrows">
+      <button class="btn-hud" id="prevBtn" aria-label="Diapositiva anterior">&larr; Anterior</button>
+      <button class="btn-hud" id="nextBtn" aria-label="Siguiente diapositiva">Siguiente &rarr;</button>
+    </div>
+  </footer>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const progressFill = document.getElementById('progressFill');
+    const slideCounter = document.getElementById('slideCounter');
+    const slideTitle = document.getElementById('slideTitle');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const themeToggle = document.getElementById('themeToggle');
+
+    let currentIndex = 0;
+    let isScrolling = false;
+
+    function updateSlide(index) {
+      if (index < 0) index = 0;
+      if (index >= slides.length) index = slides.length - 1;
+      currentIndex = index;
+
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('active', i === currentIndex);
+      });
+
+      const total = slides.length;
+      const currentNum = String(currentIndex + 1).padStart(2, '0');
+      const totalNum = String(total).padStart(2, '0');
+      slideCounter.textContent = `${currentNum} / ${totalNum}`;
+      slideTitle.textContent = slides[currentIndex].dataset.title || '';
+      progressFill.style.width = `${((currentIndex + 1) / total) * 100}%`;
+    }
+
+    prevBtn.addEventListener('click', () => updateSlide(currentIndex - 1));
+    nextBtn.addEventListener('click', () => updateSlide(currentIndex + 1));
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
+        e.preventDefault();
+        updateSlide(currentIndex + 1);
+      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+        e.preventDefault();
+        updateSlide(currentIndex - 1);
+      } else if (e.key === 'Home') {
+        updateSlide(0);
+      } else if (e.key === 'End') {
+        updateSlide(slides.length - 1);
+      }
+    });
+
+    document.addEventListener('wheel', (e) => {
+      if (isScrolling) return;
+      if (Math.abs(e.deltaY) > 30) {
+        isScrolling = true;
+        if (e.deltaY > 0) updateSlide(currentIndex + 1);
+        else updateSlide(currentIndex - 1);
+        setTimeout(() => { isScrolling = false; }, 500);
+      }
+    }, { passive: true });
+
+    let touchStartX = 0;
+    document.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    document.addEventListener('touchend', (e) => {
+      const touchEndX = e.changedTouches[0].screenX;
+      const diff = touchStartX - touchEndX;
+      if (Math.abs(diff) > 50) {
+        if (diff > 0) updateSlide(currentIndex + 1);
+        else updateSlide(currentIndex - 1);
+      }
+    }, { passive: true });
+
+    themeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('light-mode');
+      const isLight = document.body.classList.contains('light-mode');
+      themeToggle.textContent = isLight ? 'Tema: Claro' : 'Tema: Oscuro';
+    });
+
+    updateSlide(0);
+  </script>
+</body>
+</html>
